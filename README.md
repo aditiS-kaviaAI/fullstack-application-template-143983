@@ -1,1 +1,3 @@
-# fullstack-application-template-143983
+# Project Repository
+
+This is the initial README file for the project.
